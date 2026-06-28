@@ -1,0 +1,108 @@
+{
+  "nav": { "about": "Sobre", "experience": "Experiência", "education": "Formação", "certifications": "Certificações", "contact": "Contato" },
+  "hero": {
+    "title": "Engenheiro de Software | AWS Cloud | DevSecOps",
+    "email": "itsalem@gmx.de",
+    "phone": "0176 3154 7936",
+    "location": "Heideckstr. 22, 80637, Munique, Baviera, Alemanha"
+  },
+  "about": {
+    "title": "Sobre",
+    "body": "Engenheiro de Software com mais de 10 anos de experiência em desenvolvimento full-stack, infraestrutura em nuvem e práticas DevOps. Apaixonado por construir plataformas SaaS escaláveis, com expertise em TypeScript/JavaScript, PHP, Python, AWS e Infraestrutura como Código."
+  },
+  "experience": {
+    "title": "Experiência Profissional",
+    "items": [
+      {
+        "company": "Desenvolvimento Profissional Independente",
+        "role": "Desenvolvimento Profissional e Treinamento Especializado",
+        "period": "06.2025 – Presente",
+        "highlights": ["Alemão A2", "Arquiteturas de Agentes de IA", "Cibersegurança"]
+      },
+      {
+        "company": "Planerio",
+        "role": "Desenvolvedor de Software (Full Stack)",
+        "period": "07.2022 – 05.2025",
+        "highlights": [
+          "Utilizei serviços AWS (Lambda, S3, Quicksight) para aprimorar infraestrutura e análise de dados",
+          "Empreguei Terraform para automação de Infraestrutura como Código (IaC) para escalabilidade eficiente SaaS",
+          "Desenvolvi o frontend usando TypeScript e React para criar interfaces dinâmicas e amigáveis",
+          "Mantive e otimizei a plataforma SaaS existente, incluindo atualizações regulares para estabilidade do sistema",
+          "Realizei atualizações técnicas e modernizei a arquitetura de software para escalabilidade",
+          "Integrei e expandi funcionalidades de backend com Python para melhorar processamento e análise de dados"
+        ]
+      },
+      {
+        "company": "Planerio (Terceirizado)",
+        "role": "Desenvolvedor de Software (Full Stack)",
+        "period": "11.2019 – 06.2022",
+        "highlights": [
+          "Construí e melhorei funcionalidades com PHP e Symfony para expandir a plataforma SaaS",
+          "Corrigi problemas no backend e frontend para manter tudo funcionando perfeitamente",
+          "Criei telas interativas com TypeScript e React",
+          "Mantive a plataforma atualizada e estável com melhorias regulares",
+          "Atualizei partes do sistema para suportar crescimento futuro",
+          "Desenvolvimento Front-End usando NodeJS, ReactJS, Redux e REST APIs",
+          "Front-End Secundário em PHP Nativo e AngularJS",
+          "Desenvolvimento Back-End usando Laravel, Eloquent e PHP Nativo"
+        ]
+      },
+      {
+        "company": "InnoScripta",
+        "role": "Desenvolvedor de Software (Full Stack)",
+        "period": "05.2019 – 10.2019",
+        "highlights": ["Desenvolvimento full-stack e manutenção de software"]
+      },
+      {
+        "company": "IBM (Terceirizado)",
+        "role": "Analista de Sistemas",
+        "period": "04.2016 – 04.2019",
+        "highlights": [
+          "Desenvolvimento e Suporte a Integrações de Microsserviços",
+          "Manutenção de Integrações Java e Javascript",
+          "Otimização de Processamento XML/XSLT com Multithreading",
+          "Desenvolvimento de Ferramenta de Monitoramento de Integração Vue/NodeJS"
+        ]
+      },
+      {
+        "company": "161 Soluções",
+        "role": "Desenvolvedor de Software",
+        "period": "12.2013 – 04.2016",
+        "highlights": [
+          "Desenvolvimento Java Android",
+          "Desenvolvimento Backend Javascript",
+          "Desenvolvimento Web",
+          "Desenvolvimento C++ para Microcontroladores",
+          "Desenvolvimento Python para Raspberry PI"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Formação Acadêmica",
+    "items": [
+      { "institution": "Pythagoras University", "degree": "Análise e Desenvolvimento de Sistemas", "period": "01.2016 – 12.2019" },
+      { "institution": "Pythagoras University", "degree": "Especialização em Ciência de Dados", "period": "01.2021 – 06.2022" }
+    ]
+  },
+  "certifications": {
+    "title": "Certificações",
+    "items": [
+      { "name": "AWS Certified Solutions Architect – Associate", "issuer": "AWS", "date": "07.2022", "url": "https://credly.com/badges/7df0dc56-c572-49e4-a560-8bbdf3623069" },
+      { "name": "AWS Certified Cloud Practitioner", "issuer": "AWS", "date": "06.2022", "url": "https://credly.com/badges/0332c38f-6a07-4fed-979d-7d6fcaefb320" },
+      { "name": "IBM Agile Explorer", "issuer": "IBM", "date": "01.2019", "url": "https://credly.com/badges/01ab904a-2a7a-4343-956a-be240da9489c" }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "items": ["TypeScript", "JavaScript", "React", "Node.js", "PHP", "Symfony", "Laravel", "Python", "AWS", "Terraform", "Docker", "Git", "SQL", "REST APIs", "Agile/Scrum"]
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "description": "Sinta-se à vontade para entrar em contato para oportunidades ou colaborações.",
+    "linkedin": "linkedin.com/in/devsalem"
+  },
+  "footer": {
+    "copyright": "© {{year}} Melky Fernandes. Todos os direitos reservados."
+  }
+}

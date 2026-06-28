@@ -1,0 +1,108 @@
+{
+  "nav": { "about": "Über mich", "experience": "Erfahrung", "education": "Ausbildung", "certifications": "Zertifikate", "contact": "Kontakt" },
+  "hero": {
+    "title": "Softwareentwickler | AWS Cloud | DevSecOps",
+    "email": "itsalem@gmx.de",
+    "phone": "0176 3154 7936",
+    "location": "Heideckstr. 22, 80637, München, Bayern, Deutschland"
+  },
+  "about": {
+    "title": "Über mich",
+    "body": "Softwareentwickler mit über 10 Jahren Erfahrung in Full-Stack-Entwicklung, Cloud-Infrastruktur und DevOps-Praktiken. Leidenschaftlich beim Aufbau skalierbarer SaaS-Plattformen mit Expertise in TypeScript/JavaScript, PHP, Python, AWS und Infrastructure as Code."
+  },
+  "experience": {
+    "title": "Berufserfahrung",
+    "items": [
+      {
+        "company": "Unabhängige berufliche Weiterbildung",
+        "role": "Berufliche Weiterbildung und spezialisierte Schulungen",
+        "period": "06.2025 – Heute",
+        "highlights": ["Deutsch A2", "KI-Agenten-Architekturen", "Cybersicherheit"]
+      },
+      {
+        "company": "Planerio",
+        "role": "Softwareentwickler (Full Stack)",
+        "period": "07.2022 – 05.2025",
+        "highlights": [
+          "AWS-Dienste (Lambda, S3, Quicksight) zur Verbesserung von Infrastruktur und Datenanalyse genutzt",
+          "Terraform für Infrastructure as Code (IaC)-Automatisierung zur effizienten SaaS-Skalierung eingesetzt",
+          "Frontend mit TypeScript und React für benutzerfreundliche und dynamische Oberflächen entwickelt",
+          "Bestehende SaaS-Plattform gewartet und optimiert, einschließlich regelmäßiger Updates zur Systemstabilität",
+          "Technische Upgrades durchgeführt und Softwarearchitektur für Anwendungsskalierbarkeit modernisiert",
+          "Backend-Funktionalitäten mit Python integriert und erweitert"
+        ]
+      },
+      {
+        "company": "Planerio (Outsourced)",
+        "role": "Softwareentwickler (Full Stack)",
+        "period": "11.2019 – 06.2022",
+        "highlights": [
+          "Funktionen mit PHP und Symfony entwickelt und verbessert",
+          "Probleme in Backend und Frontend behoben",
+          "Interaktive Bildschirme mit TypeScript und React erstellt",
+          "Plattform mit regelmäßigen Verbesserungen aktuell und stabil gehalten",
+          "Systemteile für zukünftiges Wachstum aufgerüstet",
+          "Front-End Entwicklung mit NodeJS, ReactJS, Redux und REST APIs",
+          "Front-End Sekundär in PHP Native und AngularJS",
+          "Back-End Entwicklung mit Laravel, Eloquent und PHP Native"
+        ]
+      },
+      {
+        "company": "InnoScripta",
+        "role": "Softwareentwickler (Full Stack)",
+        "period": "05.2019 – 10.2019",
+        "highlights": ["Full-Stack-Entwicklung und Softwarewartung"]
+      },
+      {
+        "company": "IBM (Outsourced)",
+        "role": "Systemanalytiker",
+        "period": "04.2016 – 04.2019",
+        "highlights": [
+          "Mikroservice-Integrationen Entwicklung und Support",
+          "Java- und JavaScript-Integrationswartung",
+          "XML/XSLT-Verarbeitungsoptimierung mit Multithreading",
+          "Vue/NodeJS-Integrationsüberwachungstool-Entwicklung"
+        ]
+      },
+      {
+        "company": "161 Soluções",
+        "role": "Softwareentwickler",
+        "period": "12.2013 – 04.2016",
+        "highlights": [
+          "Java Android Entwicklung",
+          "JavaScript Backend Entwicklung",
+          "Webentwicklung",
+          "C++ Entwicklung für Mikrocontroller",
+          "Python Entwicklung für Raspberry PI"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "title": "Ausbildung",
+    "items": [
+      { "institution": "Pythagoras University", "degree": "Analyse und Systementwicklung", "period": "01.2016 – 12.2019" },
+      { "institution": "Pythagoras University", "degree": "Spezialisierung in Datenwissenschaft", "period": "01.2021 – 06.2022" }
+    ]
+  },
+  "certifications": {
+    "title": "Zertifikate",
+    "items": [
+      { "name": "AWS Certified Solutions Architect – Associate", "issuer": "AWS", "date": "07.2022", "url": "https://credly.com/badges/7df0dc56-c572-49e4-a560-8bbdf3623069" },
+      { "name": "AWS Certified Cloud Practitioner", "issuer": "AWS", "date": "06.2022", "url": "https://credly.com/badges/0332c38f-6a07-4fed-979d-7d6fcaefb320" },
+      { "name": "IBM Agile Explorer", "issuer": "IBM", "date": "01.2019", "url": "https://credly.com/badges/01ab904a-2a7a-4343-956a-be240da9489c" }
+    ]
+  },
+  "skills": {
+    "title": "Fähigkeiten",
+    "items": ["TypeScript", "JavaScript", "React", "Node.js", "PHP", "Symfony", "Laravel", "Python", "AWS", "Terraform", "Docker", "Git", "SQL", "REST APIs", "Agile/Scrum"]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "description": "Kontaktieren Sie mich für Möglichkeiten oder Zusammenarbeit.",
+    "linkedin": "linkedin.com/in/devsalem"
+  },
+  "footer": {
+    "copyright": "© {{year}} Melky Fernandes. Alle Rechte vorbehalten."
+  }
+}
